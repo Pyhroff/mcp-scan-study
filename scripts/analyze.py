@@ -19,3 +19,4 @@ for name, lab in labels.items():
     out[name] = dict(n=n, counts=dict(c), strict_precision_pct=round(100 * acc / n, 1), strict_ci95=wilson(acc, n),
                      lenient_precision_pct=round(100 * (acc + weak) / n, 1), lenient_ci95=wilson(acc + weak, n))
 (ROOT / "data" / "analysis.json").write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))
+#wilson backup is used
