@@ -1,0 +1,64 @@
+id,rule,severity,verdict,reason
+1,MCP101,medium,TP,npx -y @modelcontextprotocol/server-postgres has no version pin
+2,MCP101,medium,TP,docker run mcp/kubernetes has no image tag (mutable :latest)
+3,MCP101,medium,TP,npx -y mcp-deepwiki@latest uses mutable @latest tag
+4,MCP101,medium,TP,docker run py-mcp-naver-search has no image tag (mutable :latest)
+5,MCP101,medium,TP,npx @agentdeskai/browser-tools-mcp@latest uses mutable @latest tag
+6,MCP101,medium,TP,npx -y @modelcontextprotocol/server-memory has no version pin
+7,MCP101,medium,TP,npx -y mcp-notify has no version pin
+8,MCP101,medium,TP,npx -y --package=task-master-ai has no version pin
+9,MCP102,critical,TP,25-char known-prefix API key (4.45 bits entropy) stored in plain text
+10,MCP102,critical,FP,"SOPS-encrypted ciphertext (ENC[...]) in encrypted config file, not plain text"
+11,MCP102,critical,TP,9-char non-default password in PostgreSQL URL targeting host.docker.internal
+12,MCP102,critical,TP,36-char UUID API key in URL query parameter passed to remote launcher
+13,MCP102,critical,TP,8-char mixed-case alphanumeric password stored in plain text
+14,MCP102,critical,TP,32-char high-entropy (4.69 bits) API key stored in plain text
+15,MCP102,critical,TP,20-char mixed alphanumeric/symbol Bearer token in committed backup config
+16,MCP102,critical,TP,43-char alphanumeric/symbol API key passed via CLI --api-key argument
+17,MCP102,critical,TP,14-char alphanumeric/symbol API key (3.81 bits entropy) stored in plain text
+18,MCP102,critical,TP,10-char mixed-case alphanumeric password in committed backup config
+19,MCP102,critical,TP,28-char high-entropy (4.48 bits) Authorization header credential
+20,MCP102,critical,TP,43-char high-entropy (4.90 bits) API key stored in plain text
+21,MCP102,critical,TP,32-char hex/alphanumeric token in URL query parameter
+22,MCP102,critical,TP,925-char signed JWT (5.83 bits entropy) stored in plain text
+23,MCP102,critical,TP,10-char mixed-case alphanumeric password in committed backup config
+24,MCP102,critical,FP,13-char password containing dummy/placeholder word inside merged catalog
+25,MCP102,critical,FP,9-char password containing dummy/placeholder word in local dev config
+26,MCP102,critical,TP,36-char UUID API key passed via CLI --key argument
+27,MCP102,critical,FP,30-char lowercase/symbol string (no digits) containing dummy word
+28,MCP102,critical,TP,43-char high-entropy (4.91 bits) database password stored in plain text
+29,MCP103,medium,TP,Passes Windows user home directory to filesystem server
+30,MCP103,medium,TP,Passes Windows user home directory to filesystem server
+31,MCP103,medium,TP,Passes Windows user home directory to filesystem server
+32,MCP103,high,TP,Passes entire C:\ drive root to filesystem server
+33,MCP103,high,TP,Passes entire C:\ drive root to filesystem server
+34,MCP103,medium,TP,Passes /home/agent home directory to filesystem server
+35,MCP103,medium,TP,Passes Windows user home directory to filesystem server
+36,MCP103,high,TP,Passes entire C:\ drive root to filesystem server
+37,MCP104,high,TP,Plain http:// to public remote domain
+38,MCP104,high,TP,Plain http:// to public remote domain
+39,MCP104,high,TP,Plain http:// to Tailscale FQDN (WireGuard layer not visible to static check)
+40,MCP104,high,TP,Plain http:// to host.docker.internal over non-loopback hostname
+41,MCP104,high,TP,Plain http:// to public remote domain
+42,MCP104,high,TP,Plain http:// to LAN IP address
+43,MCP104,high,TP,Plain http:// to private IP address with auth header
+44,MCP104,high,TP,Plain http:// to LAN IP address
+45,MCP105,high,TP,Unofficial look-alike stripe-mcp (live on npm) vs official @stripe/mcp
+46,MCP105,high,TP,Unofficial look-alike playwright-mcp (live on npm and PyPI) vs official @playwright/mcp
+47,MCP105,high,TP,Unofficial look-alike playwright-mcp vs official @playwright/mcp (uses --no-install)
+48,MCP107,high,TP,docker run with --network host exposes host network namespace
+49,MCP107,high,TP,docker run with --network host exposes host network namespace
+50,MCP107,high,TP,docker run with --network host exposes host network namespace
+51,MCP107,high,TP,docker run with --network=host exposes host network namespace
+52,MCP107,high,TP,docker run with --network host exposes host network namespace
+53,MCP107,high,TP,docker run with --network host exposes host network namespace
+54,MCP107,high,TP,docker run bind-mounts entire host ${HOME} into container
+55,MCP107,high,TP,docker run bind-mounts /var/run/docker.sock (host root equivalent)
+56,MCP108,low,TP,autoApprove list enables 28 tools without user confirmation
+57,MCP108,low,TP,autoApprove list enables 5 write/read tools without user confirmation
+58,MCP108,low,TP,autoApprove list enables 12 filesystem read/write tools without confirmation
+59,MCP108,low,TP,autoApprove list enables send_message tool without confirmation
+60,MCP108,low,TP,autoApprove list enables 3 workspace tools without confirmation
+61,MCP108,low,TP,autoApprove list enables 7 issue/file tools without confirmation
+62,MCP108,low,TP,autoApprove list enables 4 web/code analysis tools without confirmation
+63,MCP108,medium,TP,trust: true auto-approves all tools from remote server including future additions

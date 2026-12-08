@@ -1,0 +1,1297 @@
+{
+  "mcpaudit_version": "0.11.2",
+  "collection_started_utc": "2026-12-08T07:22:46.802321+00:00",
+  "collection_finished_utc": "2026-12-08T07:32:35.780291+00:00",
+  "totals": {
+    "unique_files_collected": 2847,
+    "cli_crash_files": 1,
+    "files_checked": 2846,
+    "files_parse_error": 70,
+    "files_with_servers": 2510,
+    "servers_checked": 8272,
+    "servers_checked_without_catalog": 6551,
+    "catalog_files_excluded_count": 1,
+    "servers_with_remote_url": 1281,
+    "total_findings": 3407,
+    "findings_by_severity": {
+      "low": 159,
+      "medium": 3057,
+      "high": 41,
+      "critical": 150
+    },
+    "files_with_any_finding": 1055,
+    "share_files_with_any_finding_pct": 37.07,
+    "files_with_high_or_critical": 123,
+    "share_files_with_high_or_critical_pct": 4.32,
+    "share_files_with_servers_high_or_critical_pct": 4.9,
+    "files_with_high": 32,
+    "files_with_critical": 97
+  },
+  "by_client_type": {
+    "claude_code": {
+      "files_checked": 459,
+      "files_parse_error": 18,
+      "files_with_servers": 430,
+      "servers_checked": 1330,
+      "files_with_any_finding": 169,
+      "files_with_high_or_critical": 19,
+      "files_with_high": 4,
+      "files_with_critical": 15
+    },
+    "claude_desktop": {
+      "files_checked": 391,
+      "files_parse_error": 20,
+      "files_with_servers": 359,
+      "servers_checked": 938,
+      "files_with_any_finding": 124,
+      "files_with_high_or_critical": 16,
+      "files_with_high": 5,
+      "files_with_critical": 13
+    },
+    "cline": {
+      "files_checked": 276,
+      "files_parse_error": 5,
+      "files_with_servers": 260,
+      "servers_checked": 572,
+      "files_with_any_finding": 159,
+      "files_with_high_or_critical": 31,
+      "files_with_high": 5,
+      "files_with_critical": 26
+    },
+    "cursor": {
+      "files_checked": 471,
+      "files_parse_error": 1,
+      "files_with_servers": 462,
+      "servers_checked": 1321,
+      "files_with_any_finding": 219,
+      "files_with_high_or_critical": 23,
+      "files_with_high": 5,
+      "files_with_critical": 19
+    },
+    "gemini_cli": {
+      "files_checked": 395,
+      "files_parse_error": 2,
+      "files_with_servers": 222,
+      "servers_checked": 416,
+      "files_with_any_finding": 105,
+      "files_with_high_or_critical": 8,
+      "files_with_high": 1,
+      "files_with_critical": 7
+    },
+    "mcp_config": {
+      "files_checked": 386,
+      "files_parse_error": 17,
+      "files_with_servers": 325,
+      "servers_checked": 2574,
+      "files_with_any_finding": 95,
+      "files_with_high_or_critical": 13,
+      "files_with_high": 7,
+      "files_with_critical": 9
+    },
+    "vscode": {
+      "files_checked": 468,
+      "files_parse_error": 7,
+      "files_with_servers": 452,
+      "servers_checked": 1121,
+      "files_with_any_finding": 184,
+      "files_with_high_or_critical": 13,
+      "files_with_high": 5,
+      "files_with_critical": 8
+    }
+  },
+  "by_rule": {
+    "MCP101": {
+      "findings": 3007,
+      "servers_affected": 3006,
+      "share_of_servers_pct": 36.34,
+      "files_affected": 954,
+      "share_of_files_checked_pct": 33.52,
+      "share_of_files_with_servers_pct": 38.01,
+      "severities": {
+        "medium": 3007
+      }
+    },
+    "MCP102": {
+      "findings": 150,
+      "servers_affected": 150,
+      "share_of_servers_pct": 1.81,
+      "files_affected": 97,
+      "share_of_files_checked_pct": 3.41,
+      "share_of_files_with_servers_pct": 3.86,
+      "severities": {
+        "critical": 150
+      }
+    },
+    "MCP103": {
+      "findings": 20,
+      "servers_affected": 16,
+      "share_of_servers_pct": 0.19,
+      "files_affected": 16,
+      "share_of_files_checked_pct": 0.56,
+      "share_of_files_with_servers_pct": 0.64,
+      "severities": {
+        "medium": 16,
+        "high": 4
+      }
+    },
+    "MCP104": {
+      "findings": 18,
+      "servers_affected": 18,
+      "share_of_servers_pct": 0.22,
+      "files_affected": 14,
+      "share_of_files_checked_pct": 0.49,
+      "share_of_files_with_servers_pct": 0.56,
+      "severities": {
+        "high": 18
+      }
+    },
+    "MCP105": {
+      "findings": 3,
+      "servers_affected": 3,
+      "share_of_servers_pct": 0.04,
+      "files_affected": 3,
+      "share_of_files_checked_pct": 0.11,
+      "share_of_files_with_servers_pct": 0.12,
+      "severities": {
+        "high": 3
+      }
+    },
+    "MCP106": {
+      "findings": 0,
+      "servers_affected": 0,
+      "share_of_servers_pct": 0.0,
+      "files_affected": 0,
+      "share_of_files_checked_pct": 0.0,
+      "share_of_files_with_servers_pct": 0.0,
+      "severities": {}
+    },
+    "MCP107": {
+      "findings": 16,
+      "servers_affected": 16,
+      "share_of_servers_pct": 0.19,
+      "files_affected": 11,
+      "share_of_files_checked_pct": 0.39,
+      "share_of_files_with_servers_pct": 0.44,
+      "severities": {
+        "high": 16
+      }
+    },
+    "MCP108": {
+      "findings": 193,
+      "servers_affected": 193,
+      "share_of_servers_pct": 2.33,
+      "files_affected": 103,
+      "share_of_files_checked_pct": 3.62,
+      "share_of_files_with_servers_pct": 4.1,
+      "severities": {
+        "low": 159,
+        "medium": 34
+      }
+    }
+  },
+  "mcp101": {
+    "package_launching_servers": 3179,
+    "package_launching_servers_unpinned": 3006,
+    "package_launching_unpinned_share_pct": 94.56,
+    "by_ecosystem": {
+      "npm": {
+        "servers": 2503,
+        "specs": 2505,
+        "pinned": 124,
+        "unpinned": 2381,
+        "no_version": 1784,
+        "latest_tag": 585,
+        "other_unpinned": 12,
+        "unpinned_share_pct": 95.05
+      },
+      "pypi": {
+        "servers": 419,
+        "specs": 419,
+        "pinned": 36,
+        "unpinned": 383,
+        "no_version": 311,
+        "latest_tag": 62,
+        "other_unpinned": 10,
+        "unpinned_share_pct": 91.41
+      },
+      "docker": {
+        "servers": 257,
+        "specs": 257,
+        "pinned": 14,
+        "unpinned": 243,
+        "no_version": 168,
+        "latest_tag": 75,
+        "other_unpinned": 0,
+        "unpinned_share_pct": 94.55
+      }
+    },
+    "by_runner": {
+      "npx": 2408,
+      "uvx": 403,
+      "docker": 256,
+      "bunx": 78,
+      "uv tool run": 11,
+      "pnpm dlx": 11,
+      "pnpx": 5,
+      "pipx run": 5,
+      "npm exec": 2,
+      "pnpm exec": 1,
+      "podman": 1
+    },
+    "top_20_unpinned_packages": [
+      {
+        "package": "@modelcontextprotocol/server-filesystem",
+        "ecosystem": "npm",
+        "servers": 143,
+        "files": 136
+      },
+      {
+        "package": "@playwright/mcp",
+        "ecosystem": "npm",
+        "servers": 139,
+        "files": 137
+      },
+      {
+        "package": "@upstash/context7-mcp",
+        "ecosystem": "npm",
+        "servers": 139,
+        "files": 138
+      },
+      {
+        "package": "mcp-remote",
+        "ecosystem": "npm",
+        "servers": 138,
+        "files": 61
+      },
+      {
+        "package": "@modelcontextprotocol/server-sequential-thinking",
+        "ecosystem": "npm",
+        "servers": 102,
+        "files": 102
+      },
+      {
+        "package": "@modelcontextprotocol/server-github",
+        "ecosystem": "npm",
+        "servers": 92,
+        "files": 92
+      },
+      {
+        "package": "@modelcontextprotocol/server-memory",
+        "ecosystem": "npm",
+        "servers": 75,
+        "files": 75
+      },
+      {
+        "package": "chrome-devtools-mcp",
+        "ecosystem": "npm",
+        "servers": 64,
+        "files": 61
+      },
+      {
+        "package": "@modelcontextprotocol/server-postgres",
+        "ecosystem": "npm",
+        "servers": 39,
+        "files": 35
+      },
+      {
+        "package": "shadcn",
+        "ecosystem": "npm",
+        "servers": 35,
+        "files": 35
+      },
+      {
+        "package": "task-master-ai",
+        "ecosystem": "npm",
+        "servers": 34,
+        "files": 33
+      },
+      {
+        "package": "ghcr.io/github/github-mcp-server",
+        "ecosystem": "docker",
+        "servers": 33,
+        "files": 33
+      },
+      {
+        "package": "mcp-server-fetch",
+        "ecosystem": "pypi",
+        "servers": 32,
+        "files": 30
+      },
+      {
+        "package": "mcp-server-git",
+        "ecosystem": "pypi",
+        "servers": 31,
+        "files": 31
+      },
+      {
+        "package": "tsx",
+        "ecosystem": "npm",
+        "servers": 29,
+        "files": 16
+      },
+      {
+        "package": "@supabase/mcp-server-supabase",
+        "ecosystem": "npm",
+        "servers": 26,
+        "files": 26
+      },
+      {
+        "package": "@modelcontextprotocol/server-puppeteer",
+        "ecosystem": "npm",
+        "servers": 26,
+        "files": 25
+      },
+      {
+        "package": "code-review-graph",
+        "ecosystem": "pypi",
+        "servers": 22,
+        "files": 22
+      },
+      {
+        "package": "@modelcontextprotocol/server-brave-search",
+        "ecosystem": "npm",
+        "servers": 21,
+        "files": 21
+      },
+      {
+        "package": "@smithery/cli",
+        "ecosystem": "npm",
+        "servers": 21,
+        "files": 10
+      }
+    ]
+  },
+  "mcp102": {
+    "files_with_plaintext_credential": 97,
+    "share_of_files_checked_pct": 3.41,
+    "share_of_files_with_servers_pct": 3.86,
+    "servers_with_plaintext_credential": 150,
+    "total_findings": 150,
+    "by_token_type": [
+      {
+        "token_type": "credential",
+        "files": 75,
+        "hits": 123
+      },
+      {
+        "token_type": "JWT",
+        "files": 11,
+        "hits": 13
+      },
+      {
+        "token_type": "URL secret query parameter",
+        "files": 4,
+        "hits": 7
+      },
+      {
+        "token_type": "GitHub token",
+        "files": 4,
+        "hits": 4
+      },
+      {
+        "token_type": "password in URL",
+        "files": 2,
+        "hits": 2
+      },
+      {
+        "token_type": "OpenAI API key",
+        "files": 2,
+        "hits": 2
+      },
+      {
+        "token_type": "Stripe key",
+        "files": 2,
+        "hits": 2
+      },
+      {
+        "token_type": "Google API key",
+        "files": 2,
+        "hits": 2
+      },
+      {
+        "token_type": "Notion token",
+        "files": 1,
+        "hits": 1
+      },
+      {
+        "token_type": "Perplexity API key",
+        "files": 1,
+        "hits": 1
+      }
+    ]
+  },
+  "mcp105": [
+    {
+      "lookalike_package": "playwright-mcp",
+      "official_package": "@playwright/mcp",
+      "servers_count": 2,
+      "files_count": 2,
+      "npm": {
+        "exists": true,
+        "registry": "npm",
+        "latest_version": "0.1.1",
+        "first_publish_date": "2025-03-12T10:00:55.540Z",
+        "weekly_downloads": 12094,
+        "description": "Playwright integration for ModelContext"
+      },
+      "pypi": {
+        "exists": true,
+        "registry": "pypi",
+        "latest_version": "0.1.0",
+        "first_publish_date": "2025-03-13T05:36:08.613912Z",
+        "weekly_downloads": 340,
+        "description": "Playwright wrapper for MCP"
+      }
+    },
+    {
+      "lookalike_package": "stripe-mcp",
+      "official_package": "@stripe/mcp",
+      "servers_count": 1,
+      "files_count": 1,
+      "npm": {
+        "exists": true,
+        "registry": "npm",
+        "latest_version": "1.1.0",
+        "first_publish_date": "2026-06-01T09:31:41.453Z",
+        "weekly_downloads": 23,
+        "description": "A production-grade Model Context Protocol server for the Stripe API"
+      },
+      "pypi": {
+        "exists": false
+      }
+    }
+  ],
+  "top_20_configured_packages": [
+    {
+      "package": "@playwright/mcp",
+      "servers": 150,
+      "files": 148
+    },
+    {
+      "package": "@upstash/context7-mcp",
+      "servers": 149,
+      "files": 147
+    },
+    {
+      "package": "@modelcontextprotocol/server-filesystem",
+      "servers": 145,
+      "files": 138
+    },
+    {
+      "package": "mcp-remote",
+      "servers": 139,
+      "files": 61
+    },
+    {
+      "package": "@modelcontextprotocol/server-sequential-thinking",
+      "servers": 103,
+      "files": 103
+    },
+    {
+      "package": "@modelcontextprotocol/server-github",
+      "servers": 95,
+      "files": 95
+    },
+    {
+      "package": "@modelcontextprotocol/server-memory",
+      "servers": 76,
+      "files": 76
+    },
+    {
+      "package": "chrome-devtools-mcp",
+      "servers": 71,
+      "files": 68
+    },
+    {
+      "package": "@modelcontextprotocol/server-postgres",
+      "servers": 39,
+      "files": 35
+    },
+    {
+      "package": "shadcn",
+      "servers": 36,
+      "files": 36
+    },
+    {
+      "package": "ghcr.io/github/github-mcp-server",
+      "servers": 36,
+      "files": 36
+    },
+    {
+      "package": "mcp-server-fetch",
+      "servers": 34,
+      "files": 32
+    },
+    {
+      "package": "task-master-ai",
+      "servers": 34,
+      "files": 33
+    },
+    {
+      "package": "mcp-server-git",
+      "servers": 31,
+      "files": 31
+    },
+    {
+      "package": "tsx",
+      "servers": 29,
+      "files": 16
+    },
+    {
+      "package": "@modelcontextprotocol/server-puppeteer",
+      "servers": 27,
+      "files": 26
+    },
+    {
+      "package": "@supabase/mcp-server-supabase",
+      "servers": 26,
+      "files": 26
+    },
+    {
+      "package": "code-review-graph",
+      "servers": 26,
+      "files": 26
+    },
+    {
+      "package": "@modelcontextprotocol/server-brave-search",
+      "servers": 22,
+      "files": 22
+    },
+    {
+      "package": "next-devtools-mcp",
+      "servers": 21,
+      "files": 21
+    }
+  ],
+  "top_20_configured_server_names": [
+    {
+      "server_name": "github",
+      "servers": 234,
+      "files": 234
+    },
+    {
+      "server_name": "context7",
+      "servers": 199,
+      "files": 197
+    },
+    {
+      "server_name": "playwright",
+      "servers": 186,
+      "files": 186
+    },
+    {
+      "server_name": "filesystem",
+      "servers": 139,
+      "files": 139
+    },
+    {
+      "server_name": "sequential-thinking",
+      "servers": 98,
+      "files": 98
+    },
+    {
+      "server_name": "memory",
+      "servers": 88,
+      "files": 88
+    },
+    {
+      "server_name": "chrome-devtools",
+      "servers": 67,
+      "files": 67
+    },
+    {
+      "server_name": "fetch",
+      "servers": 59,
+      "files": 59
+    },
+    {
+      "server_name": "code-review-graph",
+      "servers": 59,
+      "files": 59
+    },
+    {
+      "server_name": "git",
+      "servers": 48,
+      "files": 48
+    },
+    {
+      "server_name": "supabase",
+      "servers": 48,
+      "files": 48
+    },
+    {
+      "server_name": "postgres",
+      "servers": 39,
+      "files": 39
+    },
+    {
+      "server_name": "shadcn",
+      "servers": 38,
+      "files": 38
+    },
+    {
+      "server_name": "serena",
+      "servers": 38,
+      "files": 38
+    },
+    {
+      "server_name": "sentry",
+      "servers": 37,
+      "files": 37
+    },
+    {
+      "server_name": "figma",
+      "servers": 36,
+      "files": 36
+    },
+    {
+      "server_name": "puppeteer",
+      "servers": 35,
+      "files": 35
+    },
+    {
+      "server_name": "notion",
+      "servers": 32,
+      "files": 31
+    },
+    {
+      "server_name": "brave-search",
+      "servers": 29,
+      "files": 29
+    },
+    {
+      "server_name": "sqlite",
+      "servers": 25,
+      "files": 25
+    }
+  ],
+  "without_catalog": {
+    "servers_checked": 6551,
+    "servers_with_remote_url": 1236,
+    "by_rule_server_shares": {
+      "MCP101": {
+        "findings": 2426,
+        "servers_affected": 2425,
+        "share_of_servers_pct": 37.02
+      },
+      "MCP102": {
+        "findings": 142,
+        "servers_affected": 142,
+        "share_of_servers_pct": 2.17
+      },
+      "MCP103": {
+        "findings": 20,
+        "servers_affected": 16,
+        "share_of_servers_pct": 0.24
+      },
+      "MCP104": {
+        "findings": 18,
+        "servers_affected": 18,
+        "share_of_servers_pct": 0.27
+      },
+      "MCP105": {
+        "findings": 3,
+        "servers_affected": 3,
+        "share_of_servers_pct": 0.05
+      },
+      "MCP106": {
+        "findings": 0,
+        "servers_affected": 0,
+        "share_of_servers_pct": 0.0
+      },
+      "MCP107": {
+        "findings": 15,
+        "servers_affected": 15,
+        "share_of_servers_pct": 0.23
+      },
+      "MCP108": {
+        "findings": 168,
+        "servers_affected": 168,
+        "share_of_servers_pct": 2.56
+      }
+    },
+    "mcp101": {
+      "package_launching_servers": 2584,
+      "package_launching_servers_unpinned": 2425,
+      "package_launching_unpinned_share_pct": 93.85,
+      "by_ecosystem": {
+        "npm": {
+          "servers": 2114,
+          "specs": 2116,
+          "pinned": 118,
+          "unpinned": 1998,
+          "no_version": 1458,
+          "latest_tag": 530,
+          "other_unpinned": 10,
+          "unpinned_share_pct": 94.42
+        },
+        "pypi": {
+          "servers": 318,
+          "specs": 318,
+          "pinned": 29,
+          "unpinned": 289,
+          "no_version": 227,
+          "latest_tag": 52,
+          "other_unpinned": 10,
+          "unpinned_share_pct": 90.88
+        },
+        "docker": {
+          "servers": 152,
+          "specs": 152,
+          "pinned": 13,
+          "unpinned": 139,
+          "no_version": 104,
+          "latest_tag": 35,
+          "other_unpinned": 0,
+          "unpinned_share_pct": 91.45
+        }
+      },
+      "by_runner": {
+        "npx": 2025,
+        "uvx": 306,
+        "docker": 152,
+        "bunx": 75,
+        "pnpm dlx": 11,
+        "uv tool run": 8,
+        "pnpx": 4,
+        "pipx run": 4,
+        "pnpm exec": 1
+      },
+      "top_20_unpinned_packages": [
+        {
+          "package": "@modelcontextprotocol/server-filesystem",
+          "ecosystem": "npm",
+          "servers": 142,
+          "files": 135
+        },
+        {
+          "package": "@playwright/mcp",
+          "ecosystem": "npm",
+          "servers": 139,
+          "files": 137
+        },
+        {
+          "package": "@upstash/context7-mcp",
+          "ecosystem": "npm",
+          "servers": 138,
+          "files": 137
+        },
+        {
+          "package": "mcp-remote",
+          "ecosystem": "npm",
+          "servers": 131,
+          "files": 60
+        },
+        {
+          "package": "@modelcontextprotocol/server-sequential-thinking",
+          "ecosystem": "npm",
+          "servers": 101,
+          "files": 101
+        },
+        {
+          "package": "@modelcontextprotocol/server-github",
+          "ecosystem": "npm",
+          "servers": 92,
+          "files": 92
+        },
+        {
+          "package": "@modelcontextprotocol/server-memory",
+          "ecosystem": "npm",
+          "servers": 74,
+          "files": 74
+        },
+        {
+          "package": "chrome-devtools-mcp",
+          "ecosystem": "npm",
+          "servers": 64,
+          "files": 61
+        },
+        {
+          "package": "@modelcontextprotocol/server-postgres",
+          "ecosystem": "npm",
+          "servers": 39,
+          "files": 35
+        },
+        {
+          "package": "shadcn",
+          "ecosystem": "npm",
+          "servers": 35,
+          "files": 35
+        },
+        {
+          "package": "task-master-ai",
+          "ecosystem": "npm",
+          "servers": 33,
+          "files": 32
+        },
+        {
+          "package": "ghcr.io/github/github-mcp-server",
+          "ecosystem": "docker",
+          "servers": 33,
+          "files": 33
+        },
+        {
+          "package": "mcp-server-git",
+          "ecosystem": "pypi",
+          "servers": 30,
+          "files": 30
+        },
+        {
+          "package": "mcp-server-fetch",
+          "ecosystem": "pypi",
+          "servers": 29,
+          "files": 29
+        },
+        {
+          "package": "@supabase/mcp-server-supabase",
+          "ecosystem": "npm",
+          "servers": 26,
+          "files": 26
+        },
+        {
+          "package": "@modelcontextprotocol/server-puppeteer",
+          "ecosystem": "npm",
+          "servers": 25,
+          "files": 24
+        },
+        {
+          "package": "code-review-graph",
+          "ecosystem": "pypi",
+          "servers": 22,
+          "files": 22
+        },
+        {
+          "package": "tsx",
+          "ecosystem": "npm",
+          "servers": 21,
+          "files": 15
+        },
+        {
+          "package": "@modelcontextprotocol/server-brave-search",
+          "ecosystem": "npm",
+          "servers": 21,
+          "files": 21
+        },
+        {
+          "package": "next-devtools-mcp",
+          "ecosystem": "npm",
+          "servers": 17,
+          "files": 17
+        }
+      ]
+    },
+    "top_20_configured_packages": [
+      {
+        "package": "@playwright/mcp",
+        "servers": 150,
+        "files": 148
+      },
+      {
+        "package": "@upstash/context7-mcp",
+        "servers": 147,
+        "files": 146
+      },
+      {
+        "package": "@modelcontextprotocol/server-filesystem",
+        "servers": 144,
+        "files": 137
+      },
+      {
+        "package": "mcp-remote",
+        "servers": 132,
+        "files": 60
+      },
+      {
+        "package": "@modelcontextprotocol/server-sequential-thinking",
+        "servers": 102,
+        "files": 102
+      },
+      {
+        "package": "@modelcontextprotocol/server-github",
+        "servers": 95,
+        "files": 95
+      },
+      {
+        "package": "@modelcontextprotocol/server-memory",
+        "servers": 75,
+        "files": 75
+      },
+      {
+        "package": "chrome-devtools-mcp",
+        "servers": 71,
+        "files": 68
+      },
+      {
+        "package": "@modelcontextprotocol/server-postgres",
+        "servers": 39,
+        "files": 35
+      },
+      {
+        "package": "shadcn",
+        "servers": 36,
+        "files": 36
+      },
+      {
+        "package": "ghcr.io/github/github-mcp-server",
+        "servers": 36,
+        "files": 36
+      },
+      {
+        "package": "task-master-ai",
+        "servers": 33,
+        "files": 32
+      },
+      {
+        "package": "mcp-server-fetch",
+        "servers": 31,
+        "files": 31
+      },
+      {
+        "package": "mcp-server-git",
+        "servers": 30,
+        "files": 30
+      },
+      {
+        "package": "@supabase/mcp-server-supabase",
+        "servers": 26,
+        "files": 26
+      },
+      {
+        "package": "@modelcontextprotocol/server-puppeteer",
+        "servers": 26,
+        "files": 25
+      },
+      {
+        "package": "code-review-graph",
+        "servers": 26,
+        "files": 26
+      },
+      {
+        "package": "@modelcontextprotocol/server-brave-search",
+        "servers": 22,
+        "files": 22
+      },
+      {
+        "package": "tsx",
+        "servers": 21,
+        "files": 15
+      },
+      {
+        "package": "next-devtools-mcp",
+        "servers": 21,
+        "files": 21
+      }
+    ],
+    "top_20_configured_server_names": [
+      {
+        "server_name": "github",
+        "servers": 233,
+        "files": 233
+      },
+      {
+        "server_name": "context7",
+        "servers": 197,
+        "files": 196
+      },
+      {
+        "server_name": "playwright",
+        "servers": 185,
+        "files": 185
+      },
+      {
+        "server_name": "filesystem",
+        "servers": 138,
+        "files": 138
+      },
+      {
+        "server_name": "sequential-thinking",
+        "servers": 97,
+        "files": 97
+      },
+      {
+        "server_name": "memory",
+        "servers": 87,
+        "files": 87
+      },
+      {
+        "server_name": "chrome-devtools",
+        "servers": 67,
+        "files": 67
+      },
+      {
+        "server_name": "code-review-graph",
+        "servers": 59,
+        "files": 59
+      },
+      {
+        "server_name": "fetch",
+        "servers": 58,
+        "files": 58
+      },
+      {
+        "server_name": "git",
+        "servers": 47,
+        "files": 47
+      },
+      {
+        "server_name": "supabase",
+        "servers": 47,
+        "files": 47
+      },
+      {
+        "server_name": "shadcn",
+        "servers": 38,
+        "files": 38
+      },
+      {
+        "server_name": "postgres",
+        "servers": 38,
+        "files": 38
+      },
+      {
+        "server_name": "serena",
+        "servers": 37,
+        "files": 37
+      },
+      {
+        "server_name": "sentry",
+        "servers": 36,
+        "files": 36
+      },
+      {
+        "server_name": "figma",
+        "servers": 35,
+        "files": 35
+      },
+      {
+        "server_name": "puppeteer",
+        "servers": 34,
+        "files": 34
+      },
+      {
+        "server_name": "notion",
+        "servers": 30,
+        "files": 30
+      },
+      {
+        "server_name": "brave-search",
+        "servers": 28,
+        "files": 28
+      },
+      {
+        "server_name": "deepwiki",
+        "servers": 25,
+        "files": 25
+      }
+    ]
+  },
+  "accuracy_audit": {
+    "seed": 20261208112,
+    "total_sampled": 63,
+    "total_tp": 59,
+    "total_fp": 4,
+    "overall_precision_pct": 93.7,
+    "by_rule": {
+      "MCP101": {
+        "sampled": 8,
+        "tp": 8,
+        "fp": 0,
+        "precision_pct": 100.0
+      },
+      "MCP102": {
+        "sampled": 20,
+        "tp": 16,
+        "fp": 4,
+        "precision_pct": 80.0
+      },
+      "MCP103": {
+        "sampled": 8,
+        "tp": 8,
+        "fp": 0,
+        "precision_pct": 100.0
+      },
+      "MCP104": {
+        "sampled": 8,
+        "tp": 8,
+        "fp": 0,
+        "precision_pct": 100.0
+      },
+      "MCP105": {
+        "sampled": 3,
+        "tp": 3,
+        "fp": 0,
+        "precision_pct": 100.0
+      },
+      "MCP107": {
+        "sampled": 8,
+        "tp": 8,
+        "fp": 0,
+        "precision_pct": 100.0
+      },
+      "MCP108": {
+        "sampled": 8,
+        "tp": 8,
+        "fp": 0,
+        "precision_pct": 100.0
+      }
+    }
+  },
+  "comparison_0_11_1_vs_0_11_2": {
+    "totals": {
+      "files_checked_0_11_1": 2846,
+      "files_checked_0_11_2": 2846,
+      "cli_crashes_0_11_1": 1,
+      "cli_crashes_0_11_2": 1,
+      "total_findings_0_11_1": 3496,
+      "total_findings_0_11_2": 3407,
+      "files_high_or_critical_0_11_1": 160,
+      "files_high_or_critical_0_11_2": 123,
+      "overall_precision_0_11_1": {
+        "tp": 49,
+        "sampled": 63,
+        "precision_pct": 77.8
+      },
+      "overall_precision_0_11_2": {
+        "tp": 59,
+        "sampled": 63,
+        "precision_pct": 93.7
+      }
+    },
+    "by_rule": {
+      "MCP101": {
+        "findings_0_11_1": 3007,
+        "findings_0_11_2": 3007,
+        "files_0_11_1": 954,
+        "files_0_11_2": 954,
+        "precision_0_11_1": {
+          "sampled": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision_pct": 100.0
+        },
+        "precision_0_11_2": {
+          "sampled": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision_pct": 100.0
+        }
+      },
+      "MCP102": {
+        "findings_0_11_1": 232,
+        "findings_0_11_2": 150,
+        "files_0_11_1": 134,
+        "files_0_11_2": 97,
+        "precision_0_11_1": {
+          "sampled": 20,
+          "tp": 10,
+          "fp": 10,
+          "precision_pct": 50.0
+        },
+        "precision_0_11_2": {
+          "sampled": 20,
+          "tp": 16,
+          "fp": 4,
+          "precision_pct": 80.0
+        }
+      },
+      "MCP103": {
+        "findings_0_11_1": 22,
+        "findings_0_11_2": 20,
+        "files_0_11_1": 18,
+        "files_0_11_2": 16,
+        "precision_0_11_1": {
+          "sampled": 8,
+          "tp": 6,
+          "fp": 2,
+          "precision_pct": 75.0
+        },
+        "precision_0_11_2": {
+          "sampled": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision_pct": 100.0
+        }
+      },
+      "MCP104": {
+        "findings_0_11_1": 23,
+        "findings_0_11_2": 18,
+        "files_0_11_1": 16,
+        "files_0_11_2": 14,
+        "precision_0_11_1": {
+          "sampled": 8,
+          "tp": 6,
+          "fp": 2,
+          "precision_pct": 75.0
+        },
+        "precision_0_11_2": {
+          "sampled": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision_pct": 100.0
+        }
+      },
+      "MCP105": {
+        "findings_0_11_1": 3,
+        "findings_0_11_2": 3,
+        "files_0_11_1": 3,
+        "files_0_11_2": 3,
+        "precision_0_11_1": {
+          "sampled": 3,
+          "tp": 3,
+          "fp": 0,
+          "precision_pct": 100.0
+        },
+        "precision_0_11_2": {
+          "sampled": 3,
+          "tp": 3,
+          "fp": 0,
+          "precision_pct": 100.0
+        }
+      },
+      "MCP106": {
+        "findings_0_11_1": 0,
+        "findings_0_11_2": 0,
+        "files_0_11_1": 0,
+        "files_0_11_2": 0,
+        "precision_0_11_1": null,
+        "precision_0_11_2": null
+      },
+      "MCP107": {
+        "findings_0_11_1": 16,
+        "findings_0_11_2": 16,
+        "files_0_11_1": 11,
+        "files_0_11_2": 11,
+        "precision_0_11_1": {
+          "sampled": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision_pct": 100.0
+        },
+        "precision_0_11_2": {
+          "sampled": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision_pct": 100.0
+        }
+      },
+      "MCP108": {
+        "findings_0_11_1": 193,
+        "findings_0_11_2": 193,
+        "files_0_11_1": 103,
+        "files_0_11_2": 103,
+        "precision_0_11_1": {
+          "sampled": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision_pct": 100.0
+        },
+        "precision_0_11_2": {
+          "sampled": 8,
+          "tp": 8,
+          "fp": 0,
+          "precision_pct": 100.0
+        }
+      }
+    }
+  }
+}
